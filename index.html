@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+       <style>
+        h1{
+            text-align: center;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        .rectangle{
+            border: 1px solid black;
+            width: 200px;
+            height: 200px;
+            margin:  auto;
+        }
+
+        .buttons{
+            padding: 20px;
+            text-align: center;
+            width: 200px;
+            margin: auto;
+        }
+
+        .buttons button{
+            padding: 10px;
+            margin: 5px;
+            font-size: 16px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: violet;
+                background-color: bisque
+                border: 1px solid black;
+                border-radius: 5px;
+                cursor: pointer;
+        }
+       </style>
+
+</head>
+<body bgcolor="pink">
+    <h1>Make Changes To The Rectangle</h1>
+
+    <div class="rectangle"></div>
+
+    <div class="buttons">
+        <button onclick="MakeCircle()">Make Circle</button>
+        <button onclick="hiderect()">Hide Rectangle</button>
+        <button onclick="showrect()">Show Rectangle</button>
+        
+    </div>
+
+    <script>
+
+          let div = document.querySelector(".rectangle");
+
+          function MakeCircle(){
+            div.style.borderRadius = "50%";
+          }
+
+            function hiderect(){
+                div.style.display = "none";
+            }
+
+            function showrect(){
+                div.style.display = "block";
+
+            }
+
+    </script>
+</body>
+</html>
